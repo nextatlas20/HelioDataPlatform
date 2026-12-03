@@ -6,3 +6,5 @@
 4. Request certification before release.
 
 Keep every pipeline folder small and self-contained.
+
+Run the repository checks before opening a review request.
