@@ -1,0 +1,5 @@
+name: user-dim-load
+owner: platform-team
+schedule: daily
+sla_minutes: 60
+description: Refreshes the conformed user dimension from the identity service export.

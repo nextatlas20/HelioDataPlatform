@@ -1,0 +1,5 @@
+name: raw-events-ingest
+owner: platform-team
+schedule: hourly
+sla_minutes: 20
+description: Ingests raw event payloads from the edge gateway into the landing bucket.

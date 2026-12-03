@@ -1,0 +1,5 @@
+name: <pipeline-name>
+owner: <handle>
+schedule: daily
+sla_minutes: 60
+description: <one sentence>

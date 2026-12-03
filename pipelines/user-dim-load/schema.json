@@ -1,0 +1,9 @@
+{
+  "columns": [
+    "user_key",
+    "email_hash",
+    "region",
+    "updated_at"
+  ],
+  "primary_key": "user_key"
+}
