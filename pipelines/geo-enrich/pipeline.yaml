@@ -1,0 +1,5 @@
+name: geo-enrich
+owner: dokafor
+schedule: daily
+sla_minutes: 30
+description: Enriches customer records with geographic attributes.

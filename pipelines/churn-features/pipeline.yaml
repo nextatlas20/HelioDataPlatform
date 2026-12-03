@@ -1,0 +1,5 @@
+name: churn-features
+owner: cnguyen
+schedule: weekly
+sla_minutes: 120
+description: Builds weekly churn propensity features for the growth team.
