@@ -1,0 +1,5 @@
+name: settlement-ledger
+owner: areyes
+schedule: daily
+sla_minutes: 90
+description: Reconciles settlement ledger entries into the finance warehouse.

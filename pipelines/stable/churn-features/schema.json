@@ -1,0 +1,8 @@
+{
+  "columns": [
+    "user_key",
+    "churn_score",
+    "window_start"
+  ],
+  "primary_key": "user_key"
+}

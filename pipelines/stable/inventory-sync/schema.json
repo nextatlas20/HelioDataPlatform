@@ -1,0 +1,9 @@
+{
+  "columns": [
+    "sku",
+    "warehouse",
+    "on_hand",
+    "synced_at"
+  ],
+  "primary_key": "sku"
+}

@@ -1,0 +1,10 @@
+{
+  "columns": [
+    "ledger_entry_id",
+    "account_id",
+    "amount_cents",
+    "currency",
+    "booked_at"
+  ],
+  "primary_key": "ledger_entry_id"
+}
