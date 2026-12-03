@@ -1,0 +1,8 @@
+{
+  "columns": [
+    "session_id",
+    "page_views",
+    "last_event_at"
+  ],
+  "primary_key": "session_id"
+}
