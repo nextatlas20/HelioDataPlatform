@@ -1,0 +1,9 @@
+{
+  "columns": [
+    "user_key",
+    "country",
+    "city",
+    "geo_source"
+  ],
+  "primary_key": "user_key"
+}
