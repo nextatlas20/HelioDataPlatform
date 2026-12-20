@@ -1,0 +1,5 @@
+name: order-cdc
+owner: esato
+schedule: realtime
+sla_minutes: 15
+description: Streams order status changes from the commerce database.

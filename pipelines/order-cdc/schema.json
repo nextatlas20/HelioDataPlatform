@@ -1,0 +1,8 @@
+{
+  "columns": [
+    "order_id",
+    "status",
+    "updated_at"
+  ],
+  "primary_key": "order_id"
+}
