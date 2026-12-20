@@ -1,0 +1,5 @@
+name: inventory-sync
+owner: hmori
+schedule: daily
+sla_minutes: 100
+description: Synchronises warehouse inventory counts into the analytics lake.
