@@ -1,0 +1,5 @@
+name: clickstream-rollup
+owner: bchen
+schedule: hourly
+sla_minutes: 45
+description: Rolls up clickstream events into hourly session summaries.
