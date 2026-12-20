@@ -1,0 +1,9 @@
+{
+  "columns": [
+    "event_id",
+    "event_type",
+    "payload",
+    "received_at"
+  ],
+  "primary_key": "event_id"
+}
