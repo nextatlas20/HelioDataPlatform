@@ -1,0 +1,5 @@
+name: fraud-score
+owner: dokafor
+schedule: daily
+sla_minutes: 30
+description: Scores orders for fraud risk ahead of payment capture.
